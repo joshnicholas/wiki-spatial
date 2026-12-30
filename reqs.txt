@@ -1,0 +1,24 @@
+ipykernel
+pandas
+matplotlib
+seaborn
+geopandas
+fuzzywuzzy
+python-Levenshtein
+shapely
+sudulunu
+scipy
+scikit-learn
+requests
+datetime
+requests
+pytz
+lxml
+huggingface
+transformers
+bs4
+selenium
+
+
+#uv add --dev -r reqs.txt
+#/Users/nicholas.josh/.local/bin/python3.15 -m pip install -r /Users/nicholas.josh/Working/aaa_project_template/reqs.txt -U --user --force-reinstall --break-system-packages
